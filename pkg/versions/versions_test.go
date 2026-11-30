@@ -125,3 +125,57 @@ func TestSort_ByLatestStrings(t *testing.T) {
 		})
 	}
 }
+
+func TestNewVersion_APKPostRelease(t *testing.T) {
+	cases := []struct {
+		newer, older string
+	}{
+		{newer: "1.0_p1", older: "1.0"},
+		{newer: "1.0_p2", older: "1.0_p1"},
+		{newer: "1.0.1", older: "1.0_p9"},
+		{newer: "10.6_p2", older: "10.6_p1"},
+		{newer: "1.9.17_p2-r0", older: "1.9.17-r3"},
+		{newer: "1.9.18-r0", older: "1.9.17_p2-r5"},
+	}
+	for _, tt := range cases {
+		t.Run(tt.newer+">"+tt.older, func(t *testing.T) {
+			newer, err := NewVersion(tt.newer)
+			assert.NoError(t, err)
+			older, err := NewVersion(tt.older)
+			assert.NoError(t, err)
+			assert.True(t, newer.GreaterThan(older))
+		})
+	}
+
+	// _pre is a pre-release tag, not a _p<N> patchlevel.
+	pre, err := NewVersion("1.0_pre1")
+	assert.NoError(t, err)
+	assert.Equal(t, "pre1", pre.Prerelease())
+}
+
+func TestSort_ByLatestStrings_PostRelease(t *testing.T) {
+	cases := []struct {
+		input    []string
+		expected []string
+	}{
+		{
+			input:    []string{"1.0", "1.0_p1"},
+			expected: []string{"1.0_p1", "1.0"},
+		},
+		{
+			input:    []string{"1.9.17-r3", "1.9.17_p2-r0"},
+			expected: []string{"1.9.17_p2-r0", "1.9.17-r3"},
+		},
+		{
+			input:    []string{"10.6_p1-r0", "10.6_p2-r0", "10.6-r4", "10.6_p1-r3"},
+			expected: []string{"10.6_p2-r0", "10.6_p1-r3", "10.6_p1-r0", "10.6-r4"},
+		},
+	}
+
+	for _, tt := range cases {
+		t.Run(strings.Join(tt.input, ","), func(t *testing.T) {
+			sort.Sort(ByLatestStrings(tt.input))
+			assert.Equal(t, tt.expected, tt.input)
+		})
+	}
+}
