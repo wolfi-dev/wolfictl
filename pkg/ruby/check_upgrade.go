@@ -129,8 +129,12 @@ func (o *Options) checkVersionConstraint(gemspecFile string) error {
 	versionLine := ""
 	scanner := bufio.NewScanner(cached)
 	for scanner.Scan() {
-		if strings.Contains(scanner.Text(), requiredRubyVersionKey) {
-			versionLine = scanner.Text()
+		line := scanner.Text()
+		if strings.HasPrefix(strings.TrimSpace(line), "#") {
+			continue
+		}
+		if strings.Contains(line, requiredRubyVersionKey) {
+			versionLine = line
 			break
 		}
 	}
