@@ -49,3 +49,15 @@ func TestVersionConstraints(t *testing.T) {
 		})
 	}
 }
+
+func TestCommentedRequiredRubyVersion(t *testing.T) {
+	file, err := os.CreateTemp("", "commented-required-ruby.gemspec")
+	assert.NoError(t, err)
+	defer os.Remove(file.Name())
+	_, err = file.Write([]byte("# Note: previously spec.required_ruby_version = '>= 2.5'\nspec.required_ruby_version = '>= 3.3'\n"))
+	assert.NoError(t, err)
+
+	o := Options{RubyUpdateVersion: "3.2.0"}
+	err = o.checkVersionConstraint(file.Name())
+	assert.Error(t, err)
+}
