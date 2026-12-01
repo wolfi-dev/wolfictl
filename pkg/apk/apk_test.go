@@ -1,10 +1,12 @@
 package apk
 
 import (
+	"io"
 	"net/http"
 	"net/http/httptest"
 	"os"
 	"path/filepath"
+	"strings"
 	"testing"
 
 	"github.com/stretchr/testify/assert"
@@ -39,4 +41,26 @@ func Test_ParseApkIndex(t *testing.T) {
 	assert.NoError(t, err)
 	assert.Equal(t, "4.33-r0", wolfiPackages["libev-doc"].Version)
 	assert.Equal(t, "0.19.0-r13", wolfiPackages["tini"].Version)
+}
+
+func Test_ParseApkIndex_PostRelease(t *testing.T) {
+	// APK "_p<N>" patchlevels are newer than the base version they follow.
+	index := `P:sudo
+V:1.9.17-r3
+A:x86_64
+o:sudo
+
+P:sudo
+V:1.9.17_p2-r0
+A:x86_64
+o:sudo
+
+P:sudo
+V:1.9.17-r2
+A:x86_64
+o:sudo
+`
+	wolfiPackages, err := ParseUnpackedApkIndex(io.NopCloser(strings.NewReader(index)))
+	assert.NoError(t, err)
+	assert.Equal(t, "1.9.17_p2-r0", wolfiPackages["sudo"].Version)
 }
