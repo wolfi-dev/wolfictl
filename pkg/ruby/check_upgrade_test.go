@@ -28,6 +28,7 @@ func TestVersionConstraints(t *testing.T) {
 		"fail_pessimistic_minor": {check: assert.Errorf, input: "spec.required_ruby_version = \"~> 3.2.0\""},
 		"fail_pessimistic_major": {check: assert.Errorf, input: "spec.required_ruby_version = \"~> 2.2\""},
 		"fail_le_single":         {check: assert.Errorf, input: "s.required_ruby_version = '<= 2.3.0'"},
+		"comment_before_active":  {check: assert.Errorf, input: "# spec.required_ruby_version = '>= 2.5'\nspec.required_ruby_version = '>= 3.4'"},
 	}
 
 	o := Options{
