@@ -265,8 +265,8 @@ github.com/chainguard-dev/go-pkgconfig v0.0.0-20260625083649-3332107431aa h1:v5W
 github.com/chainguard-dev/go-pkgconfig v0.0.0-20260625083649-3332107431aa/go.mod h1:KLjjmgdeeSz1A25ua5skKQIsqwaQl4Wlejc2w8xhwmM=
 github.com/chainguard-dev/yam v0.2.71 h1:4HzJRbaXhWL4WI/hB76fijpyZBI0LzOnGEk2fMcV2Yc=
 github.com/chainguard-dev/yam v0.2.71/go.mod h1:k252QbClUkNnmdlrFpAlBoSz+C7ZV0GJX6gIIFfHp3w=
-github.com/charmbracelet/bubbles v1.0.0 h1:12J8/ak/uCZEMQ6KU7pcfwceyjLlWsDLAxB5fXonfvc=
-github.com/charmbracelet/bubbles v1.0.0/go.mod h1:9d/Zd5GdnauMI5ivUIVisuEm3ave1XwXtD1ckyV6r3E=
+github.com/charmbracelet/bubbles v1.0.1 h1:qs8FBY+RDyVk8jjBpRrgD/nHByC4H/zmMKjYA2zmrSw=
+github.com/charmbracelet/bubbles v1.0.1/go.mod h1:frF1RaGf3Mz2DyR4s/oORhQ9ifUyAmglYkSF0JtV5Jc=
 github.com/charmbracelet/bubbletea v1.3.10 h1:otUDHWMMzQSB0Pkc87rm691KZ3SWa4KUlvF9nRvCICw=
 github.com/charmbracelet/bubbletea v1.3.10/go.mod h1:ORQfo0fk8U+po9VaNvnV95UPWA1BitP1E0N6xJPlHr4=
 github.com/charmbracelet/colorprofile v0.4.3 h1:QPa1IWkYI+AOB+fE+mg/5/4HRMZcaXex9t5KX76i20Q=
