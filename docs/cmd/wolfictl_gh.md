@@ -9,7 +9,7 @@ Commands used to interact with GitHub
 ### Options
 
 ```
-  -h, --help   help for gh
+  -h, --help[=true|false]   help for gh
 ```
 
 ### Options inherited from parent commands

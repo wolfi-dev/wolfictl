@@ -9,7 +9,7 @@ Garbage collection commands used with GitHub
 ### Options
 
 ```
-  -h, --help   help for gc
+  -h, --help[=true|false]   help for gc
 ```
 
 ### Options inherited from parent commands

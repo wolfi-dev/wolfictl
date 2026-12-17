@@ -15,8 +15,8 @@ Lint the code
 ### Options
 
 ```
-  -h, --help                    help for lint
-  -l, --list                    prints the all of available rules and exits
+  -h, --help[=true|false]       help for lint
+  -l, --list[=true|false]       prints the all of available rules and exits
   -s, --severity string         minimum severity level to report (error, warning, info) (default "warning")
       --skip-rule stringArray   list of rules to skip
 ```

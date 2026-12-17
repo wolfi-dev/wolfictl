@@ -37,7 +37,7 @@ wolfictl ruby check-upgrade . --ruby-version 3.2 --ruby-upgrade-version 3.3
 ### Options
 
 ```
-  -h, --help   help for ruby
+  -h, --help[=true|false]   help for ruby
 ```
 
 ### Options inherited from parent commands

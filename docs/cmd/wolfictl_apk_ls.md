@@ -19,10 +19,10 @@ wolfictl apk ls https://packages.wolfi.dev/os/x86_64/APKINDEX.tar.gz
 ### Options
 
 ```
-      --full                  print the full url or path
-  -h, --help                  help for ls
-      --json                  print each package as json
-      --latest                print only the latest version of each package
+      --full[=true|false]     print the full url or path
+  -h, --help[=true|false]     help for ls
+      --json[=true|false]     print each package as json
+      --latest[=true|false]   print only the latest version of each package
       --newer-than duration   print only packages newer than this duration ago
   -P, --package string        print only packages with the given name
 ```

@@ -27,8 +27,8 @@ wolfictl ruby check-upgrade . --ruby-version 3.2 --ruby-upgrade-version 3.3
 ### Options
 
 ```
-  -h, --help                          help for check-upgrade
-      --no-cache                      do not use cached results
+  -h, --help[=true|false]             help for check-upgrade
+      --no-cache[=true|false]         do not use cached results
   -u, --ruby-upgrade-version string   ruby version to check for updates
   -r, --ruby-version string           ruby version to search for
 ```

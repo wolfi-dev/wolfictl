@@ -9,7 +9,7 @@
 ### Options
 
 ```
-  -h, --help   help for image
+  -h, --help[=true|false]   help for image
 ```
 
 ### Options inherited from parent commands

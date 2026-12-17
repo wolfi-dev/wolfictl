@@ -31,15 +31,15 @@ Open browser to explore crane's deps recursively, only showing a minimum subgrap
 ### Options
 
 ```
-  -d, --dir string                  directory to search for melange configs (default ".")
-  -h, --help                        help for dot
-  -k, --keyring-append strings      path to extra keys to include in the build environment keyring (default [https://packages.wolfi.dev/os/wolfi-signing.rsa.pub])
-      --pipeline-dir strings        directory used to extend defined built-in pipelines
-  -R, --recursive                   recurse through package dependencies
-  -r, --repository-append strings   path to extra repositories to include in the build environment (default [https://packages.wolfi.dev/os])
-  -D, --show-dependents             show packages that depend on these packages, instead of these packages' dependencies
-  -S, --spanning-tree               does something like a spanning tree to avoid a huge number of edges
-      --web                         do a website
+  -d, --dir string                     directory to search for melange configs (default ".")
+  -h, --help[=true|false]              help for dot
+  -k, --keyring-append strings         path to extra keys to include in the build environment keyring (default [https://packages.wolfi.dev/os/wolfi-signing.rsa.pub])
+      --pipeline-dir strings           directory used to extend defined built-in pipelines
+  -R, --recursive[=true|false]         recurse through package dependencies
+  -r, --repository-append strings      path to extra repositories to include in the build environment (default [https://packages.wolfi.dev/os])
+  -D, --show-dependents[=true|false]   show packages that depend on these packages, instead of these packages' dependencies
+  -S, --spanning-tree[=true|false]     does something like a spanning tree to avoid a huge number of edges
+      --web[=true|false]               do a website
 ```
 
 ### Options inherited from parent commands

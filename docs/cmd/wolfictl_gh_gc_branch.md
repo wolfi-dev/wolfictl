@@ -20,9 +20,9 @@ wolfictl gh gc branch https://github.com/wolfi-dev/os --match "wolfictl-"
 ### Options
 
 ```
-      --all            close all branches if set
-  -h, --help           help for branch
-      --match string   pattern to match branches against
+      --all[=true|false]    close all branches if set
+  -h, --help[=true|false]   help for branch
+      --match string        pattern to match branches against
 ```
 
 ### Options inherited from parent commands
