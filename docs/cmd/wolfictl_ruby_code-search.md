@@ -35,8 +35,8 @@ wolfictl ruby code-search . --ruby-version 3.2 --search-terms 'language:ruby rac
 ### Options
 
 ```
-  -h, --help                       help for code-search
-      --no-cache                   do not use cached results
+  -h, --help[=true|false]          help for code-search
+      --no-cache[=true|false]      do not use cached results
   -r, --ruby-version string        ruby version to search for
   -s, --search-terms stringArray   GitHub code search term
 ```

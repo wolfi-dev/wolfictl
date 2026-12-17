@@ -20,9 +20,9 @@ wolfictl gc issues https://github.com/wolfi-dev/versions --match "version-stream
 ### Options
 
 ```
-      --all            close all issues if set
-  -h, --help           help for issues
-      --match string   pattern to match issues against
+      --all[=true|false]    close all issues if set
+  -h, --help[=true|false]   help for issues
+      --match string        pattern to match issues against
 ```
 
 ### Options inherited from parent commands

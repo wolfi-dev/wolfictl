@@ -19,9 +19,9 @@ wolfictl vex package --author=joe@doe.com config1.yaml config2.yaml
 ### Options
 
 ```
-      --author string   author of the VEX document
-  -h, --help            help for package
-      --role string     role of the author of the VEX document
+      --author string       author of the VEX document
+  -h, --help[=true|false]   help for package
+      --role string         role of the author of the VEX document
 ```
 
 ### Options inherited from parent commands

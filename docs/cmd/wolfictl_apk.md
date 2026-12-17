@@ -9,7 +9,7 @@
 ### Options
 
 ```
-  -h, --help   help for apk
+  -h, --help[=true|false]   help for apk
 ```
 
 ### Options inherited from parent commands

@@ -9,8 +9,8 @@ A CLI helper for developing Wolfi
 ### Options
 
 ```
-  -h, --help               help for wolfictl
-      --log-level string   log level (e.g. debug, info, warn, error) (default "WARN")
+  -h, --help[=true|false]   help for wolfictl
+      --log-level string    log level (e.g. debug, info, warn, error) (default "WARN")
 ```
 
 ### SEE ALSO

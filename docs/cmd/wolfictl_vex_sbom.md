@@ -34,10 +34,10 @@ wolfictl vex sbom --author=joe@doe.com sbom.spdx.json
 ### Options
 
 ```
-      --author string   author of the VEX document
-  -h, --help            help for sbom
-      --repo string     path to a local clone of the wolfi-dev/os repo
-      --role string     role of the author of the VEX document
+      --author string       author of the VEX document
+  -h, --help[=true|false]   help for sbom
+      --repo string         path to a local clone of the wolfi-dev/os repo
+      --role string         role of the author of the VEX document
 ```
 
 ### Options inherited from parent commands

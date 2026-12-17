@@ -17,7 +17,7 @@ Check so name files have not changed in upgrade
 ```
       --apk-index-url string       apk-index-url used to get existing apks.  Defaults to wolfi (default "https://packages.wolfi.dev/os/aarch64/APKINDEX.tar.gz")
   -d, --directory string           directory containing melange configs (default ".")
-  -h, --help                       help for so-name
+  -h, --help[=true|false]          help for so-name
       --package-list-file string   name of the package to compare (default "packages.log")
       --packages-dir string        directory containing new packages (default "packages")
 ```

@@ -15,7 +15,7 @@ wolfictl lint yam [file]... [flags]
 ### Options
 
 ```
-  -h, --help   help for yam
+  -h, --help[=true|false]   help for yam
 ```
 
 ### Options inherited from parent commands

@@ -31,7 +31,7 @@ Show APK(s) in a container image
 ```
   -c, --component string     show only APKs containing the given component
   -d, --distro-dir strings   path to a directory containing Melange build configuration files
-  -h, --help                 help for apk
+  -h, --help[=true|false]    help for apk
 ```
 
 ### Options inherited from parent commands

@@ -37,10 +37,10 @@ wolfictl bump openssh.yaml perl lib*.yaml
 ### Options
 
 ```
-      --dry-run       don't change anything, just print what would be done
-      --epoch         bump the package epoch (default true)
-  -h, --help          help for bump
-      --repo string   path to the wolfi/os repository (default ".")
+      --dry-run[=true|false]   don't change anything, just print what would be done
+      --epoch[=true|false]     bump the package epoch (default true)
+  -h, --help[=true|false]      help for bump
+      --repo string            path to the wolfi/os repository (default ".")
 ```
 
 ### Options inherited from parent commands

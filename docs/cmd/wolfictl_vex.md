@@ -28,7 +28,7 @@ more about the VEX tooling powering wolfictl see: https://openvex.dev/
 ### Options
 
 ```
-  -h, --help   help for vex
+  -h, --help[=true|false]   help for vex
 ```
 
 ### Options inherited from parent commands

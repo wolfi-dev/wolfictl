@@ -23,12 +23,12 @@ wolfictl gh release --bump-prerelease-with-prefix rc
 ### Options
 
 ```
-      --bump-major                           bumps the major release version
-      --bump-minor                           bumps the minor release version
-      --bump-patch                           bumps the patch release version
+      --bump-major[=true|false]              bumps the major release version
+      --bump-minor[=true|false]              bumps the minor release version
+      --bump-patch[=true|false]              bumps the patch release version
       --bump-prerelease-with-prefix string   bumps the prerelease version using the supplied prefix, if no existing prerelease exists the patch version is also bumped to align with semantic versioning
       --dir string                           directory containing the cloned github repository to release (default ".")
-  -h, --help                                 help for release
+  -h, --help[=true|false]                    help for release
 ```
 
 ### Options inherited from parent commands

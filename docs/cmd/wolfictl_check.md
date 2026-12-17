@@ -11,7 +11,7 @@ Subcommands used for CI checks in Wolfi
 ### Options
 
 ```
-  -h, --help   help for check
+  -h, --help[=true|false]   help for check
 ```
 
 ### Options inherited from parent commands
