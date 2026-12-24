@@ -35,7 +35,7 @@ jobs:
           go-version: '1.27'
           check-latest: true
 
-      - uses: chainguard-dev/actions/goimports@6c11b2df20bd863e112f1e122e2b2e07248e8464 # v1.8.6
+      - uses: chainguard-dev/actions/goimports@eb10cf748eddaeeef43f501a721d60a34ab90e1a # v1.8.7
       - run: make wolfictl
       - run: make test
 
