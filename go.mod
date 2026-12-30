@@ -11,8 +11,8 @@ replace github.com/mholt/archiver/v3 => github.com/anchore/archiver/v3 v3.5.2
 replace modernc.org/sqlite v1.33.0 => modernc.org/sqlite v1.32.0
 
 require (
-	chainguard.dev/apko v1.5.21
-	chainguard.dev/melange v0.66.4
+	chainguard.dev/apko v1.5.24
+	chainguard.dev/melange v0.67.0
 	cloud.google.com/go/storage v1.71.1
 	github.com/adrg/xdg v0.5.3
 	github.com/anchore/go-logger v0.2.0
@@ -65,7 +65,7 @@ require (
 	cel.dev/expr v0.25.3 // indirect
 	chainguard.dev/go-grpc-kit v0.20.0 // indirect
 	chainguard.dev/license v0.1.5 // indirect
-	chainguard.dev/sdk v0.5.106 // indirect
+	chainguard.dev/sdk v0.5.121 // indirect
 	cloud.google.com/go v0.123.0 // indirect
 	cloud.google.com/go/auth v0.24.4 // indirect
 	cloud.google.com/go/auth/oauth2adapt v0.3.1 // indirect
