@@ -1,6 +1,7 @@
 package versions
 
 import (
+	"regexp"
 	"strconv"
 	"strings"
 
@@ -8,6 +9,10 @@ import (
 )
 
 const apkEpochPrefix = "r"
+
+// apkPostRelease matches an APK "_p<N>" patchlevel suffix right after the
+// numeric part of a version, e.g. "1.9.17_p2" or "10.6_p1-r0".
+var apkPostRelease = regexp.MustCompile(`^(\d+(?:\.\d+)*)_p(\d+)($|[-+])`)
 
 type Interface interface {
 	// Len is the number of elements in the collection.
@@ -76,8 +81,17 @@ func equal(a, b []int) bool {
 	return true
 }
 
-// NewVersion some older versions in wolfi contain an underscore to separate pre-release
+// NewVersion some older versions in wolfi contain an underscore to separate pre-release.
+// An APK "_p<N>" suffix is a post-release patchlevel that sorts after the base
+// version, so it becomes an extra version segment instead ("1.0_p1" -> "1.0.0.1").
 func NewVersion(v string) (*version.Version, error) {
+	if m := apkPostRelease.FindStringSubmatchIndex(v); m != nil {
+		base := v[m[2]:m[3]]
+		for strings.Count(base, ".") < 2 {
+			base += ".0"
+		}
+		v = base + "." + v[m[4]:m[5]] + v[m[6]:]
+	}
 	v = strings.ReplaceAll(v, "_", "")
 	return version.NewVersion(v)
 }
